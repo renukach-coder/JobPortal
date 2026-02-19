@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Post Job</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h2>JobPortal</h2>
+  <div>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="jobs.html">Jobs</a>
+    <a href="applications.html" id="jobSeekerNav" style="display:none;">Applications</a>
+    <a href="postjob.html" id="employerNav" style="display:none;">Post Job</a>
+    <a href="managejobs.html" id="employerNav2" style="display:none;">Manage Jobs</a>
+    <a href="applicants.html" id="employerNav3" style="display:none;">Applicants</a>
+    <a href="profile.html">Profile</a>
+    <a href="#" onclick="logout()">Logout</a>
+  </div>
+</nav>
+
+<div class="container">
+  <h2>Post New Job</h2>
+  <input type="text" id="jobTitle" placeholder="Job Title"><br>
+  <input type="text" id="company" placeholder="Company Name"><br>
+  <input type="text" id="location" placeholder="Location"><br>
+  <button onclick="postJob()">Post Job</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
